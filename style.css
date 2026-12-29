@@ -1,0 +1,16 @@
+:root{--leaf:#14523a;--gold:#f4b400;--ink:#1d241f;--bg:#f3f6f1;--card:#fff;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--ink:#eef3ee;--bg:#101713;--card:#19231d;color-scheme:dark}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Noto Sans Kannada',system-ui,sans-serif}
+header{background:var(--leaf);color:#fff;padding:12px 16px;border-bottom:6px solid var(--gold)}
+header a{color:#fff}.bar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;max-width:720px;margin:auto}
+h1{margin:0;font-size:1.6rem}h2{font-size:1.15rem}main,#q{max-width:720px;margin:auto}main{padding:12px 16px}
+input,select,button{font:inherit;width:100%;min-height:46px;padding:8px 12px;border:1px solid #8a998f;border-radius:6px;background:var(--card);color:var(--ink)}
+#q{display:block;margin-top:10px}button{width:auto;cursor:pointer;font-weight:600}form button{background:var(--leaf);color:#fff;width:100%;margin-top:12px}
+label{display:block;margin-top:8px}.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px}
+.row{display:flex;justify-content:space-between;gap:12px;width:100%;text-align:left;font-weight:400;border:0;border-bottom:2px dashed #8a998f;border-radius:0;padding:14px 10px}
+.price{text-align:right}.price strong{font-size:1.7rem;font-weight:800;display:block}
+em{font-style:normal;font-size:.8rem;background:#ddd;color:#222;padding:1px 6px;border-radius:3px;display:inline-block}em.top{background:var(--gold)}
+#trend{background:var(--card);padding:12px;margin:12px 0;border:2px solid var(--leaf)}svg{width:100%;background:#fff}
+.key span{margin-right:16px;border-bottom:4px solid #c2410c}.key span+span{border-color:#14523a}.key span+span+span{border-color:#2563eb}
+table{width:100%;text-align:right;border-collapse:collapse;font-size:.9rem}.small{font-size:.85rem}
